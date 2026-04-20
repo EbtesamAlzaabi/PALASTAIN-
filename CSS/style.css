@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    margin: 100px auto;
+    width: 90%;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.card {
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    cursor: pointer;
+}
+
+.label {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    padding: 8px 20px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* Modal */
+.hero {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.hero-content {
+    width: 80%;
+    max-width: 900px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(194, 186, 186, 0.993);
+}
+
+#bigImage {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Controls */
+.close {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    cursor: pointer;
+    z-index: 1001;
+}
+/* زر الإغلاق */
+.close i {
+    font-size: 100px;
+    color: rgb(13, 218, 98);  /* هنا اللون الجديد */
+}
+
+/* الأسهم */
+.prev i,
+.next i {
+    font-size: 100px;
+    color: rgb(0, 255, 13);  /* هنا اللون الجديد */
+}
+
+/* تأثير التحويم (اختياري) */
+.prev:hover i,
+.next:hover i,
+.close:hover i {
+    color: orange;  /* لون عند التحويم */
+}
